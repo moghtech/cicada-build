@@ -160,7 +160,7 @@ executions = [
 ##
 
 [[action]]
-name = "publish-release"
+name = "publish-cicada-release"
 tags = ["cicada", "release"]
 [action.config]
 file_contents = """
