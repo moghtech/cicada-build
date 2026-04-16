@@ -118,7 +118,7 @@ repo = "cicada/build"
 on_clone.command = """
 bash ./upload-binaries.sh \
   [[CICADA_RELEASE_TAG]] \
-  ghcr.io/moghtech/cicada-binaries:2 \
+  ghcr.io/moghtech/cicada-binaries:0 \
   [[CICADA_RELEASE_VERSION]] \
   [[MOGH_FORGE_TOKEN]]
 """
