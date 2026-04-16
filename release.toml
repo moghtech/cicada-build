@@ -117,9 +117,9 @@ git_provider = "forge.mogh.tech"
 repo = "cicada/build"
 on_clone.command = """
 bash ./upload-binaries.sh \
-  [[cicada_RELEASE_TAG]] \
+  [[CICADA_RELEASE_TAG]] \
   ghcr.io/moghtech/cicada-binaries:2 \
-  [[cicada_RELEASE_VERSION]] \
+  [[CICADA_RELEASE_VERSION]] \
   [[MOGH_FORGE_TOKEN]]
 """
 
