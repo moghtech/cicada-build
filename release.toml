@@ -133,7 +133,7 @@ bash ./upload-binaries.sh \
   [[CICADA_RELEASE_TAG]] \
   ghcr.io/moghtech/cicada-binaries:0 \
   [[CICADA_RELEASE_VERSION]] \
-  [[MOGH_FORGE_TOKEN]]
+  [[CICADA_UPLOAD_TOKEN]]
 """
 
 ##
