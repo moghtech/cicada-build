@@ -187,7 +187,7 @@ tags = ["cicada", "release"]
 [action.config]
 file_contents = """
 const BRANCH = "main";
-const VERSION = "0.7.0";
+const VERSION = "1.0.0";
 const TAG = "release-1";
 
 await komodo.write("UpdateVariableValue", {
