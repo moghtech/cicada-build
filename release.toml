@@ -16,7 +16,7 @@ include_latest_tag = false
 repo = "moghtech/cicada"
 dockerfile_path = "bin/binaries.Dockerfile"
 image_registry = [
-  { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" }
+  { domain = "ghcr.io", account = "moghbot", organization = "moghtech" }
 ]
 
 ##
@@ -39,7 +39,7 @@ include_latest_tag = false
 repo = "moghtech/cicada"
 dockerfile_path = "bin/binaries.Dockerfile"
 image_registry = [
-  { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" }
+  { domain = "ghcr.io", account = "moghbot", organization = "moghtech" }
 ]
 
 ##
@@ -55,7 +55,7 @@ include_latest_tag = false
 repo = "moghtech/cicada"
 dockerfile_path = "bin/core/multi-arch.Dockerfile"
 image_registry = [
-  { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" },
+  { domain = "ghcr.io", account = "moghbot", organization = "moghtech" },
   { domain = "docker.io", account = "moghtech" }
 ]
 extra_args = [
@@ -83,7 +83,7 @@ include_latest_tag = false
 repo = "moghtech/cicada"
 dockerfile_path = "bin/periphery/multi-arch.Dockerfile"
 image_registry = [
-  { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" },
+  { domain = "ghcr.io", account = "moghbot", organization = "moghtech" },
   { domain = "docker.io", account = "moghtech" }
 ]
 extra_args = [
@@ -110,7 +110,7 @@ include_latest_tag = false
 repo = "moghtech/cicada"
 dockerfile_path = "ui/Dockerfile"
 image_registry = [
-  { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" }
+  { domain = "ghcr.io", account = "moghbot", organization = "moghtech" }
 ]
 
 ##
