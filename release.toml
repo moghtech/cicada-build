@@ -120,8 +120,7 @@ name = "upload-cicada-binaries"
 tags = ["cicada", "release", "binaries"]
 [repo.config]
 builder = "x86_64-builder"
-git_provider = "forge.mogh.tech"
-repo = "public/cicada-build"
+repo = "moghtech/cicada-build"
 on_clone.command = """
 bash ./upload-binaries.sh \
   [[CICADA_RELEASE_TAG]] \
