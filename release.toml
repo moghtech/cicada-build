@@ -8,7 +8,7 @@ tags = [
 ]
 [build.config]
 builder = "aarch64-builder"
-version = "0.7.0"
+version = "1.0.0"
 auto_increment_version = false
 image_name = "cicada-binaries"
 image_tag = "aarch64"
@@ -18,9 +18,6 @@ dockerfile_path = "bin/binaries.Dockerfile"
 image_registry = [
   { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" }
 ]
-build_args = """
-  IMAGE_TAG=""
-"""
 
 ##
 
@@ -34,7 +31,7 @@ tags = [
 ]
 [build.config]
 builder = "x86_64-builder"
-version = "0.7.0"
+version = "1.0.0"
 auto_increment_version = false
 image_name = "cicada-binaries"
 image_tag = "x86_64"
@@ -44,9 +41,6 @@ dockerfile_path = "bin/binaries.Dockerfile"
 image_registry = [
   { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" }
 ]
-build_args = """
-  IMAGE_TAG=""
-"""
 
 ##
 
@@ -55,7 +49,7 @@ name = "cicada-core"
 tags = ["cicada", "release", "core"]
 [build.config]
 builder = "x86_64-builder"
-version = "0.7.0"
+version = "1.0.0"
 auto_increment_version = false
 include_latest_tag = false
 repo = "moghtech/cicada"
@@ -83,7 +77,7 @@ name = "cicada-periphery"
 tags = ["cicada", "release", "periphery"]
 [build.config]
 builder = "x86_64-builder"
-version = "0.7.0"
+version = "1.0.0"
 auto_increment_version = false
 include_latest_tag = false
 repo = "moghtech/cicada"
@@ -110,7 +104,7 @@ name = "cicada-ui"
 tags = ["cicada", "release", "ui"]
 [build.config]
 builder = "x86_64-builder"
-version = "0.7.0"
+version = "1.0.0"
 auto_increment_version = false
 include_latest_tag = false
 repo = "moghtech/cicada"
@@ -131,7 +125,7 @@ repo = "public/cicada-build"
 on_clone.command = """
 bash ./upload-binaries.sh \
   [[CICADA_RELEASE_TAG]] \
-  ghcr.io/moghtech/cicada-binaries:0 \
+  ghcr.io/moghtech/cicada-binaries:1 \
   [[CICADA_RELEASE_VERSION]] \
   [[CICADA_UPLOAD_TOKEN]]
 """
