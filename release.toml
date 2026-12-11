@@ -206,9 +206,6 @@ for (const build of builds) {
   console.log("Updated", build.name);
 }
 
-await komodo.write("CommitSync", { sync: "cicada-release" });
-console.log("Committed changes to 'cicada-release' Sync");
-
 await komodo.execute("RunProcedure", { procedure: "build-cicada-release" });
 console.log("Launched 'build-cicada-release' Procedure");
 """
